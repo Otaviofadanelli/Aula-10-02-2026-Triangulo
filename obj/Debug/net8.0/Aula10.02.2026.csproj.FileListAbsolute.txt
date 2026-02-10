@@ -1,0 +1,14 @@
+C:\Users\452335624\Documents\Aula10.02.2026\bin\Debug\net8.0\Aula10.02.2026.exe
+C:\Users\452335624\Documents\Aula10.02.2026\bin\Debug\net8.0\Aula10.02.2026.deps.json
+C:\Users\452335624\Documents\Aula10.02.2026\bin\Debug\net8.0\Aula10.02.2026.runtimeconfig.json
+C:\Users\452335624\Documents\Aula10.02.2026\bin\Debug\net8.0\Aula10.02.2026.dll
+C:\Users\452335624\Documents\Aula10.02.2026\bin\Debug\net8.0\Aula10.02.2026.pdb
+C:\Users\452335624\Documents\Aula10.02.2026\obj\Debug\net8.0\Aula10.02.2026.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452335624\Documents\Aula10.02.2026\obj\Debug\net8.0\Aula10.02.2026.AssemblyInfoInputs.cache
+C:\Users\452335624\Documents\Aula10.02.2026\obj\Debug\net8.0\Aula10.02.2026.AssemblyInfo.cs
+C:\Users\452335624\Documents\Aula10.02.2026\obj\Debug\net8.0\Aula10.02.2026.csproj.CoreCompileInputs.cache
+C:\Users\452335624\Documents\Aula10.02.2026\obj\Debug\net8.0\Aula10.02.2026.dll
+C:\Users\452335624\Documents\Aula10.02.2026\obj\Debug\net8.0\refint\Aula10.02.2026.dll
+C:\Users\452335624\Documents\Aula10.02.2026\obj\Debug\net8.0\Aula10.02.2026.pdb
+C:\Users\452335624\Documents\Aula10.02.2026\obj\Debug\net8.0\Aula10.02.2026.genruntimeconfig.cache
+C:\Users\452335624\Documents\Aula10.02.2026\obj\Debug\net8.0\ref\Aula10.02.2026.dll
